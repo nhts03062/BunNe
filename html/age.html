@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chọn độ tuổi</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="age-body">
+  <main class="age-card">
+    <span class="badge">Xác nhận thông tin</span>
+    <h1>Hãy chọn độ tuổi của bạn một cách chân thật nhất ko ăn gian, dối lòng :))))</h1>
+    <p>Nhập lần lượt 4 số tuổi của bạn:</p>
+
+    <div class="age-inputs" aria-label="Nhập 4 chữ số">
+      <input class="age-digit" type="text" maxlength="1" autocomplete="off" aria-label="Số thứ nhất">
+      <input class="age-digit" type="text" maxlength="1" autocomplete="off" aria-label="Số thứ hai">
+      <input class="age-digit" type="text" maxlength="1" autocomplete="off" aria-label="Số thứ ba">
+      <input class="age-digit" type="text" maxlength="1" autocomplete="off" aria-label="Số thứ tư">
+    </div>
+
+    <section class="age-confirmation hidden" id="ageConfirmation" aria-live="polite">
+      <h2>Xác nhận độ tuổi của Bún !!!</h2>
+      <div class="age-actions">
+        <button class="age-confirm-button" id="confirmAge" type="button">Xác nhận đúng</button>
+        <button class="age-retry-button" id="retryAge" type="button">Nhập lại</button>
+      </div>
+    </section>
+  </main>
+  <script src="../js/age.js"></script>
+</body>
+</html>
